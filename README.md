@@ -1,6 +1,4 @@
 # AquaWork
-AquaWork is a sleek Pomodoro app with a dark liquid glass design that helps you stay focused using customizable timers and breaks. To use, start a session and follow the timer. Developers only: install via Xcode by connecting your iPhone, opening the project, selecting your device, then Product → Run.
-# AquaWork
 
 AquaWork is a sleek Pomodoro productivity app designed to help you focus in calm, structured work sessions. The app features a **dark liquid glass (glassmorphism) design**, smooth animations, and a distraction-free interface. It allows you to set customizable focus sessions and breaks, helping you stay consistent and productive while enjoying a relaxing visual experience.
 
